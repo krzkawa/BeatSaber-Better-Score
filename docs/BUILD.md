@@ -20,6 +20,10 @@ Separate steps:
 | `./scripts/test.sh` | tests only; no NDK or headset needed |
 | `./scripts/docs.sh` | regenerate the tables in `docs/` after changing settings or formula functions |
 
+## Building on GitHub
+
+The **Build** workflow does the same on every push. To start it by hand, open **Actions → Build → Run workflow**. Each finished run has `CustomScoring.qmod` under **Artifacts**, and the library with full symbols as `debug-symbols`. Downloading needs a GitHub login.
+
 ## Adding a setting
 
 Add a member to `Config` in `src/engine/config.hpp` and a row to `build()` in `config.cpp`. The menu, files, range checks and documentation follow from that row. Then use the member in `scoring.cpp` and add a test.
