@@ -1,0 +1,19 @@
+{
+  "$schema": "https://raw.githubusercontent.com/Lauriethefish/QuestPatcher.QMod/main/QuestPatcher.QMod/Resources/qmod.schema.json",
+  "_QPVersion": "1.1.0",
+  "name": "Custom Scoring",
+  "id": "${mod_id}",
+  "modloader": "Scotland2",
+  "author": "CustomScoring contributors",
+  "version": "${version}",
+  "packageId": "com.beatgames.beatsaber",
+  "packageVersion": "1.45.3_30054",
+  "description": "Design your own Beat Saber scoring in the headset: swing angles, accuracy, combo, penalties, formulas and profiles. Scores made with it are never submitted.",
+  "coverImage": "cover.png",
+  "dependencies": [],
+  "modFiles": [],
+  "lateModFiles": ["libcustomscoring.so"],
+  "libraryFiles": [],
+  "fileCopies": [],
+  "copyExtensions": []
+}

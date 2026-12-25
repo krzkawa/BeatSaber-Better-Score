@@ -1,0 +1,11 @@
+/build/
+/build-tests/
+/extern/
+/extern.cmake
+/qpm_defines.cmake
+/ndkpath.txt
+/toolchain.json
+/mod.json
+*.qmod
+compile_commands.json
+*.tar.gz
